@@ -1,0 +1,38 @@
+{
+  "name": "twitter-agentic-ai",
+  "version": "1.0.0",
+  "description": "AI-powered web agent that browses X (Twitter) like a human",
+  "main": "src/agentApp.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/agentApp.js",
+    "dev": "node --watch src/agentApp.js",
+    "test": "node src/test.js"
+  },
+  "keywords": [
+    "twitter",
+    "ai",
+    "agent",
+    "automation",
+    "web-scraping",
+    "puppeteer"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "axios": "^1.6.2",
+    "dotenv": "^16.3.1",
+    "node-cron": "^3.0.3",
+    "node-telegram-bot-api": "^0.64.0",
+    "openai": "^4.20.1",
+    "playwright": "^1.40.0",
+    "puppeteer": "^21.5.2",
+    "sharp": "^0.32.6",
+    "tesseract.js": "^5.0.2",
+    "winston": "^3.11.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0"
+  }
+}
